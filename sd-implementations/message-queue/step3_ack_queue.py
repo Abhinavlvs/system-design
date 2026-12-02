@@ -9,6 +9,7 @@ import threading
 import time
 from collections import deque
 from dataclasses import dataclass
+from typing import Optional
 
 
 @dataclass
@@ -31,7 +32,7 @@ class Queue:
             self._messages.append(Message(next(self._ids), body))
             self._cond.notify()
 
-    def consume(self, timeout=None):
+    def consume(self, timeout=None) -> Optional[Message]:
         """Block until a message is available. Return None on timeout."""
         end = None if timeout is None else time.monotonic() + timeout
         with self._cond:

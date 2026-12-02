@@ -1,0 +1,1 @@
+- [Designing Data Intensive Applications in a Nutshell](https://sushantdhiman.dev/blog/designing-data-intensive-applications-in-a-nutshell) [UR]

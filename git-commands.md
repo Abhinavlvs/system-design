@@ -125,6 +125,44 @@ git commit --fixup <commit>        # prepare a fix for an earlier commit
 git rebase -i --autosquash <base>  # auto-apply fixup commits
 ```
 
+## Fast-forward and fixing rejected pushes
+```
+git merge --ff-only <branch>        # merge only if a fast-forward is possible, else fail
+git merge --ff <branch>             # fast-forward if possible, else merge commit (default)
+git merge --no-ff <branch>          # always create a merge commit
+git pull --ff-only                  # update only if it can fast-forward (safest pull)
+git fetch origin main:main          # fast-forward local main without switching to it
+git config --global pull.ff only    # make --ff-only the default for pulls
+```
+
+Error: `! [rejected] main -> main (non-fast-forward)` means the remote has commits you don't have.
+```
+git fetch                               # download remote changes first
+git log --oneline HEAD..origin/main     # commits on remote you don't have
+git log --oneline origin/main..HEAD     # your commits not on remote
+git pull --rebase origin main           # put your commits on top of the remote ones
+git push                                # push again
+
+# if there are conflicts
+git add <file>                          # after fixing the files
+git rebase --continue                   # or "git commit" if you used a merge
+git rebase --abort                      # cancel and go back to before the pull
+git merge --abort                       # same, if you used a merge
+
+git push --force-with-lease             # only after rewriting history on purpose (amend/rebase)
+```
+
+### Force push
+```
+git push --force-with-lease origin main    # safer: fails if remote has commits you haven't seen
+git push --force origin main               # overwrites the remote branch no matter what
+git push -f origin main                    # short form of --force
+git push --force-with-lease origin <branch>   # after amend, rebase or reset
+git push -u origin <branch>                # first push of a new branch (no force needed)
+```
+
+Avoid `git push --force`: it can erase other people's commits. Use `--force-with-lease` instead, and never force push to a shared branch like `main` unless your team agrees. If you do it by mistake, `git reflog` on the machine that had the old commits can help you recover them.
+
 ---
 
 # GitHub CLI (`gh`) Cheat Sheet

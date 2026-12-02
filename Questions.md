@@ -1,0 +1,5 @@
+- different search algorithims for a search bar
+  - what datatypes or preferred db type
+  - backend system
+  - may be lets build a prototype for a search engine
+- URL shortner

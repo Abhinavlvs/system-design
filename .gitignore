@@ -1,1 +1,44 @@
 .DS_Store
+.obsidian/
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- VS Code (keeps shared settings) ---
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# --- JetBrains (PyCharm, IntelliJ, WebStorm, etc.) ---
+.idea/
+*.iml
+
+# --- Zed (project settings are often shared) ---
+# .zed/
+
+# --- Vim / Emacs / Sublime ---
+*.swp
+*~
+.#*
+*.sublime-workspace
+
+# --- Env and secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Databases (local files) ---
+*.sqlite
+*.sqlite3
+*.db
+*.mdb
+*.rdb
+dump.rdb
+
+# --- Logs and temp ---
+*.log
+tmp/
