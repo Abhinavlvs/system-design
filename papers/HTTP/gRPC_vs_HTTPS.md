@@ -25,6 +25,9 @@ gRPC runs over **HTTP/2 specifically**, not over HTTP in general:
 
 ## 2. The real comparison: gRPC vs REST/JSON over HTTPS
 
+![gRPC versus REST over HTTPS: stacks and body formats](assets/grpc-vs-rest-stack.svg)
+
+
 | | REST/JSON over HTTPS | gRPC |
 |---|---|---|
 | What it is | An architectural style over plain HTTP | A framework with a defined protocol, schema and generated code |

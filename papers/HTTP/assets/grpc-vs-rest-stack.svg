@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d">
+<title id="t">gRPC versus REST over HTTPS: stacks and payloads</title>
+<desc id="d">REST over HTTPS usually sends JSON over HTTP/1.1 or HTTP/2. gRPC sends Protocol Buffers over HTTP/2 with a 5 byte prefix on each message.</desc>
+<defs></defs>
+<rect x="0.75" y="0.75" width="898.5" height="438.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">gRPC vs REST over HTTPS</text>
+<text x="230" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111827">REST / JSON</text>
+<rect x="40" y="90" width="380" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="230.0" y="109.725" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Your handler</text>
+<text x="230.0" y="126.80000000000001" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">route + JSON parsing</text>
+<rect x="40" y="142" width="380" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="230.0" y="161.72500000000002" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">HTTP/1.1 or HTTP/2</text>
+<text x="230.0" y="178.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">text or binary framing</text>
+<rect x="40" y="194" width="380" height="44" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="230.0" y="220.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">TLS</text>
+<rect x="40" y="246" width="380" height="44" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="230.0" y="272.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">TCP</text>
+<rect x="40" y="298" width="380" height="44" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="230.0" y="324.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">IP</text>
+<text x="670" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111827">gRPC</text>
+<rect x="480" y="90" width="380" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="670.0" y="109.725" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Generated stub</text>
+<text x="670.0" y="126.80000000000001" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">typed method calls</text>
+<rect x="480" y="142" width="380" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="670.0" y="161.72500000000002" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">HTTP/2</text>
+<text x="670.0" y="178.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">required: streams, trailers</text>
+<rect x="480" y="194" width="380" height="44" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="670.0" y="220.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">TLS</text>
+<rect x="480" y="246" width="380" height="44" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="670.0" y="272.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">TCP</text>
+<rect x="480" y="298" width="380" height="44" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="670.0" y="324.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">IP</text>
+<text x="230" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">Body: {&quot;id&quot;:42,&quot;name&quot;:&quot;Asha&quot;}  (text, self-describing)</text>
+<text x="670" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">Body: 00 | 00 00 00 08 | &lt;protobuf bytes&gt;</text>
+<text x="670" y="386" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">flag, length, message (binary, schema needed)</text>
+<text x="230" y="386" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">readable with curl and browsers</text>
+<text x="450" y="420" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">gRPC reports status in HTTP/2 trailers (grpc-status), so the HTTP status is usually 200 even on errors.</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" aria-labelledby="t d">
+<title id="t">Layer 4 versus layer 7 load balancing</title>
+<desc id="d">An L4 balancer picks a backend per TCP connection using IP and port. An L7 balancer reads each HTTP request and routes by path or header.</desc>
+<defs><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker></defs>
+<rect x="0.75" y="0.75" width="898.5" height="438.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">L4 vs L7 load balancer</text>
+<text x="230" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111827">Layer 4 load balancer</text>
+<rect x="30" y="92" width="80" height="44" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="70.0" y="118.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Client</text>
+<rect x="160" y="84" width="90" height="60" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="205.0" y="119.25" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111827">LB</text>
+<line x1="110" y1="114" x2="160" y2="114" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<rect x="300" y="90" width="140" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="370.0" y="116.025" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#111827">Backend 1</text>
+<line x1="250" y1="114" x2="300" y2="112" stroke="#4B5563" stroke-width="1.4" marker-end="url(#a4B5563)"/>
+<rect x="300" y="150" width="140" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="370.0" y="176.025" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#111827">Backend 2</text>
+<line x1="250" y1="114" x2="300" y2="172" stroke="#4B5563" stroke-width="1.4" marker-end="url(#a4B5563)"/>
+<rect x="300" y="210" width="140" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="370.0" y="236.025" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#111827">Backend 3</text>
+<line x1="250" y1="114" x2="300" y2="232" stroke="#4B5563" stroke-width="1.4" marker-end="url(#a4B5563)"/>
+<text x="230" y="330.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#111827">Sees: IP addresses, ports, TCP flags</text>
+<text x="230" y="345.525" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#111827">Cannot read: HTTP path, headers, cookies</text>
+<text x="230" y="376" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Picks a backend once per connection</text>
+<text x="660" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111827">Layer 7 load balancer</text>
+<rect x="460" y="92" width="80" height="44" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="500.0" y="118.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Client</text>
+<rect x="590" y="84" width="90" height="60" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="635.0" y="119.25" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#111827">LB</text>
+<line x1="540" y1="114" x2="590" y2="114" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<rect x="730" y="90" width="140" height="44" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="800.0" y="116.025" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#111827">/api to API</text>
+<line x1="680" y1="114" x2="730" y2="112" stroke="#4B5563" stroke-width="1.4" marker-end="url(#a4B5563)"/>
+<rect x="730" y="150" width="140" height="44" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="800.0" y="176.025" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#111827">/static to CDN</text>
+<line x1="680" y1="114" x2="730" y2="172" stroke="#4B5563" stroke-width="1.4" marker-end="url(#a4B5563)"/>
+<rect x="730" y="210" width="140" height="44" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="800.0" y="236.025" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#111827">/admin to admin</text>
+<line x1="680" y1="114" x2="730" y2="232" stroke="#4B5563" stroke-width="1.4" marker-end="url(#a4B5563)"/>
+<text x="660" y="330.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#111827">Sees: method, path, Host, headers, cookies</text>
+<text x="660" y="345.525" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#111827">Can: route, rewrite, retry, cache, authenticate</text>
+<text x="660" y="376" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Picks a backend per HTTP request</text>
+</svg>

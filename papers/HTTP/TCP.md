@@ -37,13 +37,14 @@ Source: https://en.wikipedia.org/wiki/Transmission_Control_Protocol (revision ol
 
 **ACK = "I have everything up to here".** The acknowledgment number is the next byte the receiver expects. It is cumulative: ACK 2000 means bytes up to 1999 all arrived. It does not say the application has read them.
 
-**Worked example: loss and recovery.** The sender sends segments covering bytes 1000-1999, 2000-2999, 3000-3999, 4000-4999, and the second one is lost.
+**Worked example: loss and recovery.** The sender sends segments covering bytes 1000-1999, 2000-2999, 3000-3999, 4000-4999 and 5000-5999, and the second one is lost.
 
 1. Receiver gets 1000-1999 and replies `ACK 2000`.
 2. Receiver gets 3000-3999. It cannot advance past the gap, so it replies `ACK 2000` again (duplicate ACK #1).
 3. Receiver gets 4000-4999 and replies `ACK 2000` again (duplicate ACK #2).
-4. After three duplicate ACKs the sender assumes 2000-2999 is lost and **resends it right away** (fast retransmit), without waiting for a timer. With SACK, the receiver also says "I already have 3000-4999", so only the missing range is resent.
-5. The receiver then has everything and sends `ACK 5000`.
+4. Receiver gets 5000-5999 and replies `ACK 2000` again (duplicate ACK #3).
+5. After three duplicate ACKs the sender assumes 2000-2999 is lost and **resends it right away** (fast retransmit), without waiting for a timer. With SACK, the receiver also says "I already have 3000-5999", so only the missing range is resent.
+6. The receiver then has everything and sends `ACK 6000`.
 
 If duplicate ACKs never arrive (for example the last segment is lost), the sender's **retransmission timer** fires instead and it resends. Each time the timer fires, the wait doubles.
 
@@ -98,6 +99,9 @@ A web server splits a file into segments. IP adds the destination address. The r
 ---
 
 ## 2. TCP segment structure
+
+![TCP header field layout](assets/tcp-header.svg)
+
 
 TCP takes data from a stream, chunks it, adds a header and produces a **segment**, which is encapsulated in an IP datagram.
 
@@ -188,6 +192,9 @@ The OS manages a connection through a **socket**. The local endpoint moves throu
 
 ### 3.1 Connection establishment
 
+![TCP three-way handshake and four-way teardown](assets/tcp-handshake-teardown.svg)
+
+
 The server binds and listens first (**passive open**). The client's **active open** is a three-step handshake:
 
 1. **SYN:** the client sends SYN with a random sequence number **x**.
@@ -213,6 +220,11 @@ Steps 1 and 2 establish one direction's sequence number. Steps 2 and 3 establish
 - Both endpoints allocate space for unacknowledged packets and for received-but-unread data.
 
 ### 3.4 Data transfer
+
+![Duplicate ACKs trigger a fast retransmit of a lost segment](assets/tcp-loss-recovery.svg)
+
+![Congestion window sawtooth: slow start, congestion avoidance, and drops on loss](assets/tcp-congestion-sawtooth.svg)
+
 
 Differences from UDP:
 - **Ordered** delivery by sequence number.

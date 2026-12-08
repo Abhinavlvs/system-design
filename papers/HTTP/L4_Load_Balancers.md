@@ -2,6 +2,9 @@
 
 ## What "LB at layer 4" means
 
+![Layer 4 versus layer 7 load balancing](assets/l4-vs-l7-load-balancer.svg)
+
+
 The load balancer makes routing decisions using only transport-layer information: source and destination IP and port, and TCP or UDP. It never parses the payload. It doesn't know whether the bytes are HTTP, a database protocol or SSH.
 
 | | L4 LB | L7 LB |

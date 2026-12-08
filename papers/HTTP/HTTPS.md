@@ -17,6 +17,9 @@ The HTTP messages themselves (methods, headers, status codes, bodies) are byte-f
 
 ## 2. Where it sits in the stack
 
+![HTTPS layering and what an on-path observer can see](assets/https-layering.svg)
+
+
 ```
 HTTP (HTTP/1.1 or HTTP/2)         <- what the browser/server programs write
 -----------------------------
@@ -125,6 +128,9 @@ The TCP page makes this point: TLS handshakes run **serially after** TCP, TLS 1.
 
 ### 5.2 What happens in the TLS handshake (TLS 1.3, simplified)
 
+![TLS 1.3 handshake after the TCP handshake](assets/tls13-handshake.svg)
+
+
 1. **ClientHello.** The client sends: supported TLS versions, supported cipher suites, a random value, a **key share** (its half of a Diffie-Hellman exchange), and extensions:
    - **SNI (Server Name Indication):** the hostname it wants, so one IP can host many sites.
    - **ALPN (Application-Layer Protocol Negotiation, RFC 7301):** the protocols it can speak, such as `h2` and `http/1.1`. **[HTTP page]** mentions ALPN as how HTTP/2 is negotiated.
@@ -190,6 +196,9 @@ The path and query string are not visible, but the **hostname** usually is, thro
 ---
 
 ## 8. Impact on load balancers, proxies and caches
+
+![Layer 4 versus layer 7 load balancing](assets/l4-vs-l7-load-balancer.svg)
+
 
 This connects directly to `L4_Load_Balancers.md` and the HTTP notes.
 

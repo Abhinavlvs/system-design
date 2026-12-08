@@ -90,6 +90,11 @@ HTTP has been revised over time. Versions are written **HTTP/#**. The article gi
 
 ### 3.1 Transport layer
 
+![What HTTP/1.1, HTTP/2 and HTTP/3 each run on](assets/http-versions-stacks.svg)
+
+![Head-of-line blocking in HTTP/1.1, HTTP/2 over TCP and HTTP/3 over QUIC](assets/head-of-line-blocking.svg)
+
+
 - HTTP **presumes a reliable transport**. **TCP** was the standard choice before HTTP/3 (RFC 9110 section 3.3). HTTP/3 uses **QUIC**, which provides reliability on top of unreliable UDP.
 - HTTP/1.1 and earlier were adapted to plain UDP as **HTTPMU** (multicast) and **HTTPU** (unicast). These are used in **UPnP** and **SSDP** on local networks.
 
@@ -164,6 +169,9 @@ Benefits of persistence in 1.1:
 ---
 
 ## 4. Message format
+
+![Anatomy of an HTTP request and response: start line, headers, blank line, body](assets/http-message-anatomy.svg)
+
 
 This section describes **HTTP/1.1** messages. **HTTP/2 and HTTP/3 are binary**:
 - Headers are sent in a **HEADERS frame** plus zero or more **CONTINUATION frames**.

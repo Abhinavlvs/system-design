@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-labelledby="t d">
+<title id="t">Text protocol versus binary protocol on the wire</title>
+<desc id="d">A text protocol uses readable lines ended by a delimiter. A binary protocol uses a length prefix and fixed fields in network byte order.</desc>
+<defs></defs>
+<rect x="0.75" y="0.75" width="898.5" height="398.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">Text vs binary protocols</text>
+<text x="230" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Text (HTTP/1.1, Redis RESP, SMTP)</text>
+<text x="670" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Binary (Postgres, HTTP/2, gRPC)</text>
+<rect x="40" y="92" width="380" height="90" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="54" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#111827">GET /hi HTTP/1.1\r\n</text>
+<text x="54" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#111827">Host: a.com\r\n</text>
+<text x="54" y="162" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="normal" text-anchor="start" fill="#111827">\r\n</text>
+<text x="230" y="224" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Lines end with \r\n. The reader scans for the delimiter.</text>
+<text x="230" y="242" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Human readable (nc, curl -v). Bigger and slower to parse.</text>
+<rect x="480" y="112" width="60" height="50" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="510.0" y="141.025" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#111827">type</text>
+<rect x="544" y="112" width="110" height="50" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="599.0" y="141.025" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#111827">length (4 B)</text>
+<rect x="658" y="112" width="200" height="50" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="758.0" y="141.025" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#111827">payload (length bytes)</text>
+<text x="670" y="190" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Fixed header, then length-prefixed payload.</text>
+<text x="670" y="224" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Integers are big-endian (network byte order).</text>
+<text x="670" y="242" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Compact and fast to parse. Needs a spec or tool to read.</text>
+<rect x="40" y="276" width="820" height="84" rx="6" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+<text x="450" y="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111827">Framing: the receiver must know where one message ends.</text>
+<text x="450" y="322" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">TCP is a byte stream with no message boundaries. Text uses delimiters or Content-Length. Binary uses a length prefix.</text>
+<text x="450" y="344" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">Example: length 8 means read exactly the next 8 bytes, then the next message starts.</text>
+</svg>

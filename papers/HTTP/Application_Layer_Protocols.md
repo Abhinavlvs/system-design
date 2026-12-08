@@ -61,6 +61,9 @@ Mostly, but not evenly.
 
 ### The narrow waist
 
+![The hourglass: many protocols above and below, one IP layer in the middle](assets/protocol-hourglass.svg)
+
+
 The internet layer is the **narrow waist** of the stack.
 
 - Many applications sit above it and many link technologies sit below it, but nearly all traffic goes through IP.

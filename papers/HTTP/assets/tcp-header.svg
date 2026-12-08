@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d">
+<title id="t">TCP header layout</title>
+<desc id="d">Rows of 32 bits showing source port, destination port, sequence number, acknowledgment number, data offset, flags, window, checksum, urgent pointer, options and data.</desc>
+<defs></defs>
+<rect x="0.75" y="0.75" width="898.5" height="518.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">TCP header (each row is 32 bits)</text>
+<text x="42" y="64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="start" fill="#4B5563">0</text>
+<text x="218" y="64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="start" fill="#4B5563">8</text>
+<text x="394" y="64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="start" fill="#4B5563">16</text>
+<text x="570" y="64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="start" fill="#4B5563">24</text>
+<text x="742" y="64" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="end" fill="#4B5563">31</text>
+<line x1="40" y1="68" x2="40" y2="74" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="216" y1="68" x2="216" y2="74" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="392" y1="68" x2="392" y2="74" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="568" y1="68" x2="568" y2="74" stroke="#9CA3AF" stroke-width="1.2"/>
+<line x1="744" y1="68" x2="744" y2="74" stroke="#9CA3AF" stroke-width="1.2"/>
+<rect x="40" y="76" width="352" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="216.0" y="95.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111827">Source Port</text>
+<text x="216.0" y="112.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">16 bits</text>
+<rect x="392" y="76" width="352" height="44" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="568.0" y="95.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111827">Destination Port</text>
+<text x="568.0" y="112.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">16 bits</text>
+<text x="758" y="102" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4B5563">bytes 0-3</text>
+<rect x="40" y="120" width="704" height="44" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="392.0" y="139.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111827">Sequence Number</text>
+<text x="392.0" y="156.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">32 bits: position of the first data byte (or the ISN when SYN is set)</text>
+<text x="758" y="146" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4B5563">bytes 4-7</text>
+<rect x="40" y="164" width="704" height="44" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="392.0" y="183.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111827">Acknowledgment Number</text>
+<text x="392.0" y="200.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">32 bits: next byte the sender of this ACK expects</text>
+<text x="758" y="190" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4B5563">bytes 8-11</text>
+<rect x="40" y="208" width="88" height="66" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="84.0" y="237.7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#111827">Data</text>
+<text x="84.0" y="252.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#111827">Offset</text>
+<rect x="128" y="208" width="88" height="66" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="172.0" y="244.675" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" text-anchor="middle" fill="#111827">Reserved</text>
+<rect x="216" y="208" width="176" height="66" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="304" y="222" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" text-anchor="middle" fill="#111827">Flags (1 bit each)</text>
+<rect x="217.5" y="232" width="19" height="34" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="227.0" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#111827">CWR</text>
+<rect x="239.5" y="232" width="19" height="34" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="249.0" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#111827">ECE</text>
+<rect x="261.5" y="232" width="19" height="34" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="271.0" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#111827">URG</text>
+<rect x="283.5" y="232" width="19" height="34" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="293.0" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#111827">ACK</text>
+<rect x="305.5" y="232" width="19" height="34" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="315.0" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#111827">PSH</text>
+<rect x="327.5" y="232" width="19" height="34" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="337.0" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#111827">RST</text>
+<rect x="349.5" y="232" width="19" height="34" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="359.0" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#111827">SYN</text>
+<rect x="371.5" y="232" width="19" height="34" rx="3" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="381.0" y="253" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="8.5" font-weight="bold" text-anchor="middle" fill="#111827">FIN</text>
+<rect x="392" y="208" width="352" height="66" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="568.0" y="238.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111827">Window</text>
+<text x="568.0" y="255.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">16 bits: receive window</text>
+<text x="758" y="246" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4B5563">bytes 12-15</text>
+<rect x="40" y="274" width="352" height="44" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="216.0" y="293.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111827">Checksum</text>
+<text x="216.0" y="310.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">16 bits</text>
+<rect x="392" y="274" width="352" height="44" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="568.0" y="293.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111827">Urgent Pointer</text>
+<text x="568.0" y="310.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">16 bits (only if URG)</text>
+<text x="758" y="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4B5563">bytes 16-19</text>
+<rect x="40" y="318" width="704" height="44" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="392.0" y="337.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111827">Options (0 to 40 bytes)</text>
+<text x="392.0" y="354.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">MSS, window scale, SACK, timestamps; padded to 32 bits</text>
+<text x="758" y="344" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="start" fill="#4B5563">bytes 20-59</text>
+<rect x="40" y="362" width="704" height="50" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="392.0" y="384.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="middle" fill="#111827">Data (payload)</text>
+<text x="392.0" y="401.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">not counted in the header; length = IP total length - IP header - TCP header</text>
+<line x1="752" y1="76" x2="752" y2="318" stroke="#4B5563" stroke-width="1.2"/>
+<text x="450" y="500" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">Minimum header: 20 bytes (Data Offset = 5). Maximum: 60 bytes (Data Offset = 15).</text>
+</svg>

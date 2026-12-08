@@ -8,6 +8,9 @@ Sourcing note: this file is **general networking knowledge, not taken from the f
 
 ## 1. The map
 
+![Common protocols grouped by TCP/IP layer](assets/protocols-by-layer-map.svg)
+
+
 ```
  Application   HTTP/1.1  HTTP/2  HTTP/3  WebSocket  gRPC  Thrift  DNS  DHCP  NTP
                SMTP  IMAP  SSH  FTP  MQTT  AMQP  Kafka  Postgres  Redis  SNMP  SIP ...
@@ -243,6 +246,9 @@ Each database defines its own application-layer protocol over TCP, usually with 
 
 ### 7.1 HTTP/2
 
+![HTTP/1.1, HTTP/2 and HTTP/3 stacks](assets/http-versions-stacks.svg)
+
+
 ```
 HTTP semantics (methods, headers, status codes, bodies)
 HTTP/2 framing (streams, HPACK)
@@ -279,6 +285,9 @@ IP
 - **Operational note:** many firewalls and load balancers treat UDP differently. An L4 balancer must handle UDP and QUIC connection IDs.
 
 ### 7.3 WebSocket
+
+![WebSocket upgrade from HTTP to frames](assets/websocket-upgrade.svg)
+
 
 ```
 Your messages (text or binary frames)

@@ -43,6 +43,11 @@ The **IETF** (Internet Engineering Task Force) maintains the standards. The suit
 
 ## Core concepts explained (intuition first)
 
+![Scope and address used at each TCP/IP layer: application, transport, internet and link](assets/layers-scope-addresses.svg)
+
+![Encapsulation: each layer wraps the data from the layer above with its own header](assets/encapsulation.svg)
+
+
 **Why layers at all.** Sending data between two programs on different continents involves wires, radio, addressing, routing, loss recovery and application formats. Splitting it into layers lets each layer solve one problem and hide it from the one above. A web browser does not need to know whether it is on Wi-Fi or Ethernet. Wi-Fi hardware does not need to know about HTTP.
 
 **Each layer has a different "scope".**

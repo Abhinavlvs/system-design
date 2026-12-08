@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-labelledby="t d">
+<title id="t">HTTPS is HTTP carried inside TLS inside TCP</title>
+<desc id="d">HTTP request is encrypted by TLS, TCP carries the ciphertext, and an on-path observer sees only IP, TCP and the TLS records plus the server name.</desc>
+<defs><marker id="a9CA3AF" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9CA3AF"/></marker></defs>
+<rect x="0.75" y="0.75" width="858.5" height="398.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="430.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">HTTPS = HTTP over TLS over TCP</text>
+<text x="160" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#4B5563">What your application writes</text>
+<rect x="40" y="88" width="240" height="50" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="160.0" y="110.75" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">HTTP</text>
+<text x="160.0" y="128.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">GET /account HTTP/1.1</text>
+<rect x="40" y="150" width="240" height="50" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="160.0" y="172.75" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">TLS</text>
+<text x="160.0" y="190.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">encrypt + authenticate</text>
+<rect x="40" y="212" width="240" height="50" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="160.0" y="234.75" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">TCP</text>
+<text x="160.0" y="252.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">ports, reliability</text>
+<rect x="40" y="274" width="240" height="50" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="160.0" y="296.75" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">IP</text>
+<text x="160.0" y="314.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">addresses</text>
+<line x1="280" y1="175" x2="400" y2="175" stroke="#9CA3AF" stroke-width="1.6" marker-end="url(#a9CA3AF)"/>
+<text x="340" y="166" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">on the wire</text>
+<text x="640" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#4B5563">What an on-path observer sees</text>
+<rect x="420" y="88" width="400" height="236" rx="6" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5"/>
+<rect x="436" y="100" width="368" height="40" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="620.0" y="117.375" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">IP header</text>
+<text x="620.0" y="134.3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">source and destination addresses</text>
+<rect x="436" y="148" width="368" height="40" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="620.0" y="165.375" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">TCP header</text>
+<text x="620.0" y="182.3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">ports, sequence numbers</text>
+<rect x="436" y="196" width="368" height="54" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="620.0" y="213.54999999999998" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">TLS record</text>
+<text x="620.0" y="230.475" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">ciphertext: method, path, headers,</text>
+<text x="620.0" y="243.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">cookies and body are unreadable</text>
+<text x="620" y="276" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Also visible: the server name (SNI) in the</text>
+<text x="620" y="292" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">handshake, packet sizes and timing.</text>
+<text x="620" y="312" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#16A34A">Hidden: everything inside the TLS record.</text>
+<text x="430" y="365" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">The server proves its identity with a certificate. Both sides then share keys that the observer never learns.</text>
+</svg>

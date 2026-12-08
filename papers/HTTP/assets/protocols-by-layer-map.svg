@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="900" height="520" role="img" aria-labelledby="t d">
+<title id="t">Where common protocols sit in the TCP/IP layers</title>
+<desc id="d">Application, security, transport, internet and link layers with the common protocols at each.</desc>
+<defs></defs>
+<rect x="0.75" y="0.75" width="898.5" height="518.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">Protocols by layer</text>
+<text x="40" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#4B5563">Application</text>
+<rect x="40" y="94" width="73" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="76.5" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">HTTP/1.1</text>
+<rect x="121" y="94" width="60" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="151.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">HTTP/2</text>
+<rect x="189" y="94" width="60" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="219.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">HTTP/3</text>
+<rect x="257" y="94" width="80" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="297.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">WebSocket</text>
+<rect x="345" y="94" width="46" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="368.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">gRPC</text>
+<rect x="399" y="94" width="60" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="429.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">Thrift</text>
+<rect x="467" y="94" width="40" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="487.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">DNS</text>
+<rect x="515" y="94" width="46" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="538.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">SMTP</text>
+<rect x="569" y="94" width="46" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="592.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">IMAP</text>
+<rect x="623" y="94" width="40" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="643.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">SSH</text>
+<rect x="671" y="94" width="40" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="691.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">FTP</text>
+<rect x="719" y="94" width="46" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="742.0" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">MQTT</text>
+<rect x="773" y="94" width="73" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="809.5" y="111.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">Postgres</text>
+<rect x="40" y="128" width="53" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="66.5" y="145.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">Redis</text>
+<rect x="101" y="128" width="100" height="26" rx="13.0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.2"/>
+<text x="151.0" y="145.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">Arrow Flight</text>
+<text x="40" y="194" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#4B5563">Security (between app and transport)</text>
+<rect x="40" y="204" width="67" height="26" rx="13.0" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.2"/>
+<text x="73.5" y="221.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">TLS 1.3</text>
+<rect x="115" y="204" width="46" height="26" rx="13.0" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.2"/>
+<text x="138.0" y="221.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">DTLS</text>
+<rect x="169" y="204" width="147" height="26" rx="13.0" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.2"/>
+<text x="242.5" y="221.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">QUIC&#x27;s built-in TLS</text>
+<text x="40" y="270" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#4B5563">Transport</text>
+<rect x="40" y="280" width="40" height="26" rx="13.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+<text x="60.0" y="297.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">TCP</text>
+<rect x="88" y="280" width="40" height="26" rx="13.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+<text x="108.0" y="297.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">UDP</text>
+<rect x="136" y="280" width="120" height="26" rx="13.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+<text x="196.0" y="297.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">QUIC (over UDP)</text>
+<rect x="264" y="280" width="46" height="26" rx="13.0" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.2"/>
+<text x="287.0" y="297.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">SCTP</text>
+<text x="40" y="346" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#4B5563">Internet</text>
+<rect x="40" y="356" width="46" height="26" rx="13.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+<text x="63.0" y="373.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">IPv4</text>
+<rect x="94" y="356" width="46" height="26" rx="13.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+<text x="117.0" y="373.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">IPv6</text>
+<rect x="148" y="356" width="46" height="26" rx="13.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+<text x="171.0" y="373.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">ICMP</text>
+<rect x="202" y="356" width="53" height="26" rx="13.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+<text x="228.5" y="373.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">IPsec</text>
+<rect x="263" y="356" width="107" height="26" rx="13.0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+<text x="316.5" y="373.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">BGP routes it</text>
+<text x="40" y="422" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" text-anchor="start" fill="#4B5563">Link</text>
+<rect x="40" y="432" width="73" height="26" rx="13.0" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="76.5" y="449.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">Ethernet</text>
+<rect x="121" y="432" width="53" height="26" rx="13.0" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="147.5" y="449.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">Wi-Fi</text>
+<rect x="182" y="432" width="40" height="26" rx="13.0" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="202.0" y="449.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">ARP</text>
+<rect x="230" y="432" width="40" height="26" rx="13.0" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="250.0" y="449.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">PPP</text>
+<rect x="278" y="432" width="33" height="26" rx="13.0" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.2"/>
+<text x="294.5" y="449.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#111827">5G</text>
+</svg>

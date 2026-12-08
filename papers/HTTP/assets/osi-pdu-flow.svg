@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640" role="img" aria-labelledby="t d">
+<title id="t">How data moves down and up the OSI layers</title>
+<desc id="d">Two seven-layer stacks. Data descends the sender stack gaining headers, crosses the medium, and ascends the receiver stack losing them. Peer layers talk logically.</desc>
+<defs><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker></defs>
+<rect x="0.75" y="0.75" width="898.5" height="638.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">Encapsulation and peer communication across the layers</text>
+<text x="170" y="66" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#4B5563">Sender</text>
+<text x="730" y="66" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#4B5563">Receiver</text>
+<rect x="80" y="78" width="180" height="46" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="170.0" y="105.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">7  Application</text>
+<rect x="640" y="78" width="180" height="46" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="730.0" y="105.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">7  Application</text>
+<line x1="170" y1="124" x2="170" y2="140" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="730" y1="140" x2="730" y2="124" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="260" y1="101.0" x2="640" y2="101.0" stroke="#9CA3AF" stroke-width="1.3" stroke-dasharray="5 4"/>
+<rect x="392.0" y="88.0" width="116" height="26" rx="13" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="450" y="105.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Layer 7 protocol</text>
+<text x="50" y="105.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Data</text>
+<text x="870" y="105.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Data</text>
+<rect x="80" y="140" width="180" height="46" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="170.0" y="167.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">6  Presentation</text>
+<rect x="640" y="140" width="180" height="46" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="730.0" y="167.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">6  Presentation</text>
+<line x1="170" y1="186" x2="170" y2="202" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="730" y1="202" x2="730" y2="186" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="260" y1="163.0" x2="640" y2="163.0" stroke="#9CA3AF" stroke-width="1.3" stroke-dasharray="5 4"/>
+<rect x="392.0" y="150.0" width="116" height="26" rx="13" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="450" y="167.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Layer 6 protocol</text>
+<text x="50" y="167.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Data</text>
+<text x="870" y="167.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Data</text>
+<rect x="80" y="202" width="180" height="46" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="170.0" y="229.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">5  Session</text>
+<rect x="640" y="202" width="180" height="46" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="730.0" y="229.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">5  Session</text>
+<line x1="170" y1="248" x2="170" y2="264" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="730" y1="264" x2="730" y2="248" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="260" y1="225.0" x2="640" y2="225.0" stroke="#9CA3AF" stroke-width="1.3" stroke-dasharray="5 4"/>
+<rect x="392.0" y="212.0" width="116" height="26" rx="13" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="450" y="229.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Layer 5 protocol</text>
+<text x="50" y="229.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Data</text>
+<text x="870" y="229.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Data</text>
+<rect x="80" y="264" width="180" height="46" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="170.0" y="291.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">4  Transport</text>
+<rect x="640" y="264" width="180" height="46" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="730.0" y="291.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">4  Transport</text>
+<line x1="170" y1="310" x2="170" y2="326" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="730" y1="326" x2="730" y2="310" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="260" y1="287.0" x2="640" y2="287.0" stroke="#9CA3AF" stroke-width="1.3" stroke-dasharray="5 4"/>
+<rect x="392.0" y="274.0" width="116" height="26" rx="13" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="450" y="291.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Layer 4 protocol</text>
+<text x="50" y="291.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Segment</text>
+<text x="870" y="291.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Segment</text>
+<rect x="80" y="326" width="180" height="46" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="170.0" y="353.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">3  Network</text>
+<rect x="640" y="326" width="180" height="46" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="730.0" y="353.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">3  Network</text>
+<line x1="170" y1="372" x2="170" y2="388" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="730" y1="388" x2="730" y2="372" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="260" y1="349.0" x2="640" y2="349.0" stroke="#9CA3AF" stroke-width="1.3" stroke-dasharray="5 4"/>
+<rect x="392.0" y="336.0" width="116" height="26" rx="13" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="450" y="353.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Layer 3 protocol</text>
+<text x="50" y="353.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Packet</text>
+<text x="870" y="353.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Packet</text>
+<rect x="80" y="388" width="180" height="46" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5"/>
+<text x="170.0" y="415.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">2  Data link</text>
+<rect x="640" y="388" width="180" height="46" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5"/>
+<text x="730.0" y="415.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">2  Data link</text>
+<line x1="170" y1="434" x2="170" y2="450" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="730" y1="450" x2="730" y2="434" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="260" y1="411.0" x2="640" y2="411.0" stroke="#9CA3AF" stroke-width="1.3" stroke-dasharray="5 4"/>
+<rect x="392.0" y="398.0" width="116" height="26" rx="13" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="450" y="415.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Layer 2 protocol</text>
+<text x="50" y="415.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Frame</text>
+<text x="870" y="415.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Frame</text>
+<rect x="80" y="450" width="180" height="46" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5"/>
+<text x="170.0" y="477.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">1  Physical</text>
+<rect x="640" y="450" width="180" height="46" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5"/>
+<text x="730.0" y="477.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">1  Physical</text>
+<line x1="260" y1="473.0" x2="640" y2="473.0" stroke="#9CA3AF" stroke-width="1.3" stroke-dasharray="5 4"/>
+<rect x="376.0" y="460.0" width="148" height="26" rx="13" fill="#FFFFFF" stroke="#6B7280" stroke-width="1"/>
+<text x="450" y="477.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">signals on the medium</text>
+<text x="50" y="477.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Bits</text>
+<text x="870" y="477.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#4B5563">Bits</text>
+<text x="170" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">each layer adds its header (or footer)</text>
+<text x="730" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">each layer removes its own header</text>
+<text x="450" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">Physical medium: cable, fibre, radio</text>
+</svg>

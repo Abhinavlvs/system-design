@@ -50,6 +50,9 @@ ISO/IEC 7498-1 is also published as **ITU-T Recommendation X.200**.
 
 ## 2. Layer architecture
 
+![How data moves down the seven OSI layers on the sender and up on the receiver, with the unit of data at each layer](assets/osi-pdu-flow.svg)
+
+
 *(Tagged as needing more citations, December 2025.)*
 
 X.200 describes seven layers numbered 1 to 7, with layer 1 at the bottom. Layers 7 to 4 are called the **host layers** and layers 3 to 1 the **media layers**.
@@ -203,6 +206,9 @@ The page has a long table that lists OSI layers, the original OSI protocols and 
 | 1 Physical | X.25 (X.21bis), EIA/TIA-232, EIA/TIA-449, EIA-530, G.703 | TCP/IP does not care about the medium as long as it can carry octets. Other: RS-422, PhoneNet, UMTS air interfaces, RJ45, V.35, V.34, I.430/I.431, T1, E1, 10BASE-T/100BASE-TX/1000BASE-T, POTS, SONET/SDH, Bluetooth, DSL, IEEE 802.11 PHY, G.hn PHY, DOCSIS, DWDM, OTN |
 
 ### 5.1 Comparison with the TCP/IP model
+
+![The seven OSI layers mapped to the four TCP/IP layers, with example protocols](assets/osi-vs-tcpip.svg)
+
 
 Points the page makes:
 

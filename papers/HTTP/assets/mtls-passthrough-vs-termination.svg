@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-labelledby="t d">
+<title id="t">mTLS with TLS passthrough versus termination at a proxy</title>
+<desc id="d">With passthrough the TLS session runs from client to backend. With termination the proxy ends TLS and opens a second connection to the backend.</desc>
+<defs><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16A34A"/></marker></defs>
+<rect x="0.75" y="0.75" width="898.5" height="458.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">mTLS: passthrough vs termination</text>
+<text x="450" y="80" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Passthrough: the proxy only forwards TCP bytes</text>
+<text x="450" y="280" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Termination: the proxy ends TLS and opens a new connection</text>
+<rect x="40" y="110" width="130" height="56" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="105.0" y="135.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Client</text>
+<text x="105.0" y="153.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">has client cert</text>
+<rect x="385" y="110" width="130" height="56" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="450.0" y="135.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">L4 proxy</text>
+<text x="450.0" y="153.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">cannot read bytes</text>
+<rect x="730" y="110" width="130" height="56" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="795.0" y="135.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Backend</text>
+<text x="795.0" y="153.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">verifies client cert</text>
+<line x1="170" y1="138" x2="385" y2="138" stroke="#2563EB" stroke-width="3" marker-end="url(#a2563EB)"/>
+<line x1="515" y1="138" x2="730" y2="138" stroke="#2563EB" stroke-width="3" marker-end="url(#a2563EB)"/>
+<text x="450" y="100" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#2563EB">one TLS session, client to backend (mutual authentication)</text>
+<text x="450" y="200" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">Backend sees the client identity. The proxy cannot route or allow by it.</text>
+<rect x="40" y="310" width="130" height="56" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="105.0" y="335.40000000000003" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Client</text>
+<text x="105.0" y="353.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">has client cert</text>
+<rect x="385" y="310" width="130" height="56" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="450.0" y="335.40000000000003" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Proxy</text>
+<text x="450.0" y="353.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">verifies client cert</text>
+<rect x="730" y="310" width="130" height="56" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="795.0" y="335.40000000000003" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Backend</text>
+<text x="795.0" y="353.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">sees proxy only</text>
+<line x1="170" y1="338" x2="385" y2="338" stroke="#2563EB" stroke-width="3" marker-end="url(#a2563EB)"/>
+<line x1="515" y1="338" x2="730" y2="338" stroke="#16A34A" stroke-width="3" marker-end="url(#a16A34A)"/>
+<text x="277" y="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#2563EB">TLS session 1</text>
+<text x="622" y="300" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#16A34A">TLS session 2 (or plain)</text>
+<text x="450" y="400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">Proxy can enforce and route on identity. The backend learns it only if the proxy forwards it</text>
+<text x="450" y="418" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">(for example PROXY protocol v2 or a header). Trust now includes the proxy.</text>
+<line x1="40" y1="236" x2="860" y2="236" stroke="#E5E7EB" stroke-width="1.2"/>
+</svg>

@@ -74,6 +74,9 @@ The TCP connection is the same kind as for HTTP. Only the bytes you send differ.
 
 ## 4. How the bytes are wrapped on the way out
 
+![Encapsulation: each layer wraps the data from the layer above](assets/encapsulation.svg)
+
+
 ```
 Your bytes:   GET / HTTP/1.1 ...                  <- application protocol (HTTP)
 + TCP header: ports 51234 -> 80, seq, ack, flags  <- TCP wraps it into a segment
@@ -249,6 +252,9 @@ The length (13) counts the 4 length bytes plus the 9 bytes of SQL text including
 ---
 
 ## 8. What is a binary protocol?
+
+![Text protocol versus binary protocol on the wire](assets/text-vs-binary.svg)
+
 
 TCP only carries bytes. A protocol decides **how to write information as bytes**. There are two broad styles.
 
