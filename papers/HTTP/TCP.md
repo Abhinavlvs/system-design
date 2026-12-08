@@ -2,6 +2,55 @@
 
 Source: https://en.wikipedia.org/wiki/Transmission_Control_Protocol (revision oldid 1386775603, CC BY-SA 4.0). These notes are a section-by-section paraphrase of that page, in page order.
 
+<!-- toc -->
+
+## Table of contents
+
+- [Overview](#overview)
+- [Core concepts explained (intuition first)](#core-concepts-explained-intuition-first)
+- [1. Network function](#1-network-function)
+- [2. TCP segment structure](#2-tcp-segment-structure)
+  - [Header layout](#header-layout)
+  - [Flags](#flags)
+  - [Checksum](#checksum)
+  - [Options](#options)
+- [3. Protocol operation](#3-protocol-operation)
+  - [3.1 Connection establishment](#31-connection-establishment)
+  - [3.2 Connection termination](#32-connection-termination)
+  - [3.3 Resource usage](#33-resource-usage)
+  - [3.4 Data transfer](#34-data-transfer)
+  - [3.5 Maximum segment size (MSS)](#35-maximum-segment-size-mss)
+  - [3.6 Selective acknowledgments (SACK)](#36-selective-acknowledgments-sack)
+  - [3.7 Window scaling](#37-window-scaling)
+  - [3.8 TCP timestamps](#38-tcp-timestamps)
+  - [3.9 Out-of-band data](#39-out-of-band-data)
+  - [3.10 Forcing data delivery](#310-forcing-data-delivery)
+- [4. Vulnerabilities](#4-vulnerabilities)
+  - [4.1 Denial of service](#41-denial-of-service)
+  - [4.2 Connection hijacking](#42-connection-hijacking)
+  - [4.3 TCP veto](#43-tcp-veto)
+- [5. TCP ports](#5-tcp-ports)
+- [6. Development](#6-development)
+- [7. Hardware implementations](#7-hardware-implementations)
+- [8. Wire image and ossification](#8-wire-image-and-ossification)
+- [9. Performance](#9-performance)
+- [10. Acceleration](#10-acceleration)
+- [11. Debugging](#11-debugging)
+- [12. Alternatives](#12-alternatives)
+- [13. Checksum computation](#13-checksum-computation)
+  - [13.1 TCP checksum for IPv4](#131-tcp-checksum-for-ipv4)
+  - [13.2 TCP checksum for IPv6](#132-tcp-checksum-for-ipv6)
+  - [13.3 Checksum offload](#133-checksum-offload)
+- [14. See also](#14-see-also)
+- [15. Notes](#15-notes)
+- [16. References (key items; the page has about 140)](#16-references-key-items-the-page-has-about-140)
+- [17. Further reading](#17-further-reading)
+- [18. External links](#18-external-links)
+- [Conflicts and caveats from the source page](#conflicts-and-caveats-from-the-source-page)
+- [Related notes](#related-notes)
+
+<!-- /toc -->
+
 ---
 
 ## Overview

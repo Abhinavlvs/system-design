@@ -4,6 +4,22 @@ Question this note answers: are Postgres, Redis, SSH, SMTP and gRPC application-
 
 Short answer: **yes, all five are application-layer protocols**, and the number of protocols per layer varies a lot. The application layer has hundreds, the transport layer has a handful, and the internet layer is effectively one protocol (IP).
 
+<!-- toc -->
+
+## Table of contents
+
+- [1. What makes something an application-layer protocol](#1-what-makes-something-an-application-layer-protocol)
+- [2. The five protocols](#2-the-five-protocols)
+  - [How each one uses the layers below](#how-each-one-uses-the-layers-below)
+  - [The gRPC special case](#the-grpc-special-case)
+- [3. "The suite has many protocols for each layer": is that true?](#3-the-suite-has-many-protocols-for-each-layer-is-that-true)
+  - [The narrow waist](#the-narrow-waist)
+  - [Why the link layer is "many"](#why-the-link-layer-is-many)
+- [4. Practical consequences](#4-practical-consequences)
+- [Related notes](#related-notes)
+
+<!-- /toc -->
+
 ---
 
 ## 1. What makes something an application-layer protocol

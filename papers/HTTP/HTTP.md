@@ -2,6 +2,36 @@
 
 Source: https://en.wikipedia.org/wiki/HTTP (semi-protected page). These notes are a section-by-section paraphrase of that page, in page order. Usage statistics are as stated on the page (W3Techs data retrieved 2026).
 
+<!-- toc -->
+
+## Table of contents
+
+- [Infobox facts](#infobox-facts)
+- [Overview (lead)](#overview-lead)
+- [1. Versions](#1-versions)
+- [2. Use](#2-use)
+- [3. Technology](#3-technology)
+  - [3.1 Transport layer](#31-transport-layer)
+  - [3.2 Data exchange](#32-data-exchange)
+  - [3.3 Application session](#33-application-session)
+  - [3.4 Authentication](#34-authentication)
+  - [3.5 Encrypted connection](#35-encrypted-connection)
+- [4. Message format](#4-message-format)
+  - [4.1 Header](#41-header)
+  - [4.2 Body](#42-body)
+  - [4.3 Entity](#43-entity)
+  - [4.4 Header field](#44-header-field)
+  - [4.5 Request](#45-request)
+  - [4.6 Response](#46-response)
+  - [4.7 Worked example](#47-worked-example)
+- [5. Similar protocols](#5-similar-protocols)
+- [6. See also](#6-see-also)
+- [7. Notes](#7-notes)
+- [8. References (key items; the page lists 70)](#8-references-key-items-the-page-lists-70)
+- [9. External links](#9-external-links)
+
+<!-- /toc -->
+
 ---
 
 ## Infobox facts

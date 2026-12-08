@@ -1,5 +1,15 @@
 # Layer 4 Load Balancers and Direct Use of the Transport Layer
 
+<!-- toc -->
+
+## Table of contents
+
+- [What "LB at layer 4" means](#what-lb-at-layer-4-means)
+- ["Bypassing" the application layer](#bypassing-the-application-layer)
+- [Related notes](#related-notes)
+
+<!-- /toc -->
+
 ## What "LB at layer 4" means
 
 ![Layer 4 versus layer 7 load balancing](assets/l4-vs-l7-load-balancer.svg)

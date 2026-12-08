@@ -2,6 +2,48 @@
 
 "Runs over TCP" means a protocol hands its bytes to a TCP connection and relies on TCP to deliver them reliably and in order. The protocol only defines what the bytes mean. TCP never looks inside them.
 
+<!-- toc -->
+
+## Table of contents
+
+- [1. Example in code: HTTP over a raw TCP socket (Python)](#1-example-in-code-http-over-a-raw-tcp-socket-python)
+- [2. Example on the command line: HTTP with `nc`](#2-example-on-the-command-line-http-with-nc)
+  - [What you would see on the wire (`tcpdump` or Wireshark)](#what-you-would-see-on-the-wire-tcpdump-or-wireshark)
+- [3. Same idea, different protocol: Redis by hand](#3-same-idea-different-protocol-redis-by-hand)
+- [4. How the bytes are wrapped on the way out](#4-how-the-bytes-are-wrapped-on-the-way-out)
+- [5. Contrast: protocols that do not run over TCP](#5-contrast-protocols-that-do-not-run-over-tcp)
+- [6. Example: HTTPS (HTTP over TLS over TCP)](#6-example-https-http-over-tls-over-tcp)
+  - [Python: the same code with one extra step](#python-the-same-code-with-one-extra-step)
+  - [Command line: `openssl` in place of `nc`](#command-line-openssl-in-place-of-nc)
+  - [What you would see on the wire (`tcpdump` or Wireshark)](#what-you-would-see-on-the-wire-tcpdump-or-wireshark-1)
+  - [The wrapping on the way out](#the-wrapping-on-the-way-out)
+- [7. Example: Postgres (a binary protocol over TCP)](#7-example-postgres-a-binary-protocol-over-tcp)
+  - [What the messages look like on the wire](#what-the-messages-look-like-on-the-wire)
+  - [What is different from HTTP](#what-is-different-from-http)
+  - [Where this matters for load balancing](#where-this-matters-for-load-balancing)
+- [8. What is a binary protocol?](#8-what-is-a-binary-protocol)
+  - [The same number in both styles](#the-same-number-in-both-styles)
+  - [The same idea at the protocol level](#the-same-idea-at-the-protocol-level)
+  - [How a binary protocol finds message boundaries](#how-a-binary-protocol-finds-message-boundaries)
+  - [Byte order](#byte-order)
+  - [Trade-offs](#trade-offs)
+  - [Common mix-ups](#common-mix-ups)
+- [9. Does HTTP have serialization?](#9-does-http-have-serialization)
+  - [1. HTTP serializes its own message structure](#1-http-serializes-its-own-message-structure)
+  - [2. HTTP carries a body without interpreting it](#2-http-carries-a-body-without-interpreting-it)
+  - [3. Example: JSON over HTTP](#3-example-json-over-http)
+  - [4. Serialization formats commonly used inside HTTP](#4-serialization-formats-commonly-used-inside-http)
+  - [5. How this compares with other protocols](#5-how-this-compares-with-other-protocols)
+- [10. Apache Arrow: is it over TCP?](#10-apache-arrow-is-it-over-tcp)
+  - [1. What Arrow is](#1-what-arrow-is)
+  - [2. Three ways Arrow data is moved](#2-three-ways-arrow-data-is-moved)
+  - [3. The stack for Arrow Flight](#3-the-stack-for-arrow-flight)
+  - [4. Where Arrow is not over TCP at all](#4-where-arrow-is-not-over-tcp-at-all)
+  - [5. How it compares with the other formats in these notes](#5-how-it-compares-with-the-other-formats-in-these-notes)
+- [Related notes](#related-notes)
+
+<!-- /toc -->
+
 ---
 
 ## 1. Example in code: HTTP over a raw TCP socket (Python)

@@ -2,6 +2,34 @@
 
 Source: https://en.wikipedia.org/wiki/Internet_protocol_suite (revision oldid 1386775607, last edited 20 November 2026, CC BY-SA 4.0). These notes are a section-by-section paraphrase of that page, in page order.
 
+<!-- toc -->
+
+## Table of contents
+
+- [Overview](#overview)
+  - [The four abstraction layers](#the-four-abstraction-layers)
+  - [Standards and relation to OSI](#standards-and-relation-to-osi)
+- [Core concepts explained (intuition first)](#core-concepts-explained-intuition-first)
+- [1. Key architectural principles](#1-key-architectural-principles)
+- [2. Link layer](#2-link-layer)
+- [3. Internet layer](#3-internet-layer)
+- [4. Transport layer](#4-transport-layer)
+  - [TCP guarantees](#tcp-guarantees)
+  - [SCTP](#sctp)
+  - [UDP](#udp)
+  - [QUIC](#quic)
+- [5. Application layer](#5-application-layer)
+- [6. Layering evolution and representations in the literature](#6-layering-evolution-and-representations-in-the-literature)
+- [7. Comparison of TCP/IP and OSI layering](#7-comparison-of-tcpip-and-osi-layering)
+- [8. Implementations](#8-implementations)
+- [9. See also](#9-see-also)
+- [10. Notes](#10-notes)
+- [11. References (key items)](#11-references-key-items)
+- [12. Bibliography](#12-bibliography)
+- [13. External links](#13-external-links)
+
+<!-- /toc -->
+
 ---
 
 ## Overview

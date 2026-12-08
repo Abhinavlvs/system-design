@@ -2,6 +2,17 @@
 
 Sourcing note: general networking knowledge, not taken from the Wikipedia pages.
 
+<!-- toc -->
+
+## Table of contents
+
+- [1. They are not alternatives at the same level](#1-they-are-not-alternatives-at-the-same-level)
+- [2. The real comparison: gRPC vs REST/JSON over HTTPS](#2-the-real-comparison-grpc-vs-restjson-over-https)
+- [3. What this means in practice](#3-what-this-means-in-practice)
+- [Related notes](#related-notes)
+
+<!-- /toc -->
+
 ---
 
 ## 1. They are not alternatives at the same level

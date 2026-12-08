@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-labelledby="t d">
+<title id="t">How CertificateVerify proves possession of the private key</title>
+<desc id="d">The client hashes the handshake transcript, signs the hash with its private key, and sends the signature. The server verifies it with the public key from the client certificate.</desc>
+<defs><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker></defs>
+<rect x="0.75" y="0.75" width="898.5" height="418.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">How a client proves it owns the key</text>
+<text x="220" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Client</text>
+<text x="680" y="76" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Server</text>
+<rect x="60" y="92" width="320" height="50" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="220.0" y="114.725" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Handshake transcript</text>
+<text x="220.0" y="131.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">both hellos, key shares, random values, certificates</text>
+<rect x="60" y="170" width="320" height="44" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="220.0" y="196.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Hash of transcript</text>
+<rect x="60" y="242" width="320" height="56" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="220.0" y="267.725" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Sign with client PRIVATE key</text>
+<text x="220.0" y="284.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">the key never leaves the client</text>
+<line x1="220" y1="142" x2="220" y2="170" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="220" y1="214" x2="220" y2="242" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="380" y1="270" x2="520" y2="270" stroke="#2563EB" stroke-width="2.4" marker-end="url(#a2563EB)"/>
+<text x="450" y="258" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" text-anchor="middle" fill="#2563EB">certificate + signature</text>
+<rect x="520" y="92" width="320" height="50" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="680.0" y="114.725" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Same transcript, hashed locally</text>
+<text x="680.0" y="131.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">server computes it independently</text>
+<rect x="520" y="170" width="320" height="44" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="680.0" y="196.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Client public key from certificate</text>
+<rect x="520" y="242" width="320" height="56" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="680.0" y="267.725" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Verify the signature</text>
+<text x="680.0" y="284.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="normal" text-anchor="middle" fill="#4B5563">match = client holds the private key</text>
+<line x1="680" y1="142" x2="680" y2="170" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="680" y1="214" x2="680" y2="242" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<text x="450" y="340" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">The transcript contains values unique to this connection, so a recorded signature is useless on any other connection.</text>
+<text x="450" y="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">Copying the certificate file does not help an attacker: without the private key they cannot produce the signature.</text>
+<text x="450" y="392" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" text-anchor="middle" fill="#4B5563">The certificate key signs only. Traffic is encrypted with session keys from the ephemeral key exchange (ECDHE).</text>
+</svg>

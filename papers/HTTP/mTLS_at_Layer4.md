@@ -2,6 +2,25 @@
 
 Sourcing note: general networking knowledge plus a description of ztunnel supplied by you ("written in Rust, scoped to L3 and L4 functions such as mTLS, authentication, L4 authorization and telemetry"). This is not from the Wikipedia pages. Product details (NGINX, HAProxy, Istio ztunnel) are from memory, so check each product's documentation before relying on them.
 
+<!-- toc -->
+
+## Table of contents
+
+- [1. What mTLS is](#1-what-mtls-is)
+- [2. Can a layer 4 device support mTLS?](#2-can-a-layer-4-device-support-mtls)
+  - [2.1 TLS passthrough: mTLS works end to end](#21-tls-passthrough-mtls-works-end-to-end)
+  - [2.2 TLS termination at L4: possible, check your product](#22-tls-termination-at-l4-possible-check-your-product)
+  - [2.3 Comparison](#23-comparison)
+- [3. ztunnel: mTLS at L4 inside a service mesh](#3-ztunnel-mtls-at-l4-inside-a-service-mesh)
+  - [3.1 How it works](#31-how-it-works)
+  - [3.2 What "terminates at the node" means](#32-what-terminates-at-the-node-means)
+  - [3.3 How it compares with a generic L4 proxy that terminates TLS](#33-how-it-compares-with-a-generic-l4-proxy-that-terminates-tls)
+  - [3.4 Differences from a normal load balancer](#34-differences-from-a-normal-load-balancer)
+- [4. Choosing an approach](#4-choosing-an-approach)
+- [Related notes](#related-notes)
+
+<!-- /toc -->
+
 ---
 
 ## 1. What mTLS is

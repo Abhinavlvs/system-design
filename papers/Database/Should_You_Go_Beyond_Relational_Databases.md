@@ -4,6 +4,23 @@ Source: https://blog.teamtreehouse.com/should-you-go-beyond-relational-databases
 
 Notes on the Treehouse Blog article of the same name (published 16 December 2024, category "Learn", about 7 minutes to read; the page shows a later "last updated" date of 12 May 2026). These notes are a paraphrased summary in the article's order, not a copy. The article's promotional passages (ETL tool, API platform, free trial) are left out.
 
+<!-- toc -->
+
+## Table of contents
+
+- [Main idea](#main-idea)
+- [1. Signs you may be pushing a relational database to its limits](#1-signs-you-may-be-pushing-a-relational-database-to-its-limits)
+  - [1.1 Structural symptoms](#11-structural-symptoms)
+  - [1.2 Scalability symptoms](#12-scalability-symptoms)
+- [2. Non-relational databases: overview](#2-non-relational-databases-overview)
+- [3. MapReduce and batch processing](#3-mapreduce-and-batch-processing)
+- [4. Choosing the right database](#4-choosing-the-right-database)
+- [5. Trends](#5-trends)
+- [6. Final thoughts](#6-final-thoughts)
+- [About the page's comments](#about-the-pages-comments)
+
+<!-- /toc -->
+
 ---
 
 ## Main idea

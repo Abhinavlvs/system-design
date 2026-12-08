@@ -4,6 +4,41 @@ Sourcing note: this file is **general networking knowledge, not taken from the f
 
 **On "every protocol":** a complete list is not possible. IANA's port registry alone has thousands of entries and anyone can invent a new application protocol. This catalog covers the protocols you will actually meet, grouped so you can see how they relate, and explains each one.
 
+<!-- toc -->
+
+## Table of contents
+
+- [1. The map](#1-the-map)
+- [2. Link layer: how bits move on one network segment](#2-link-layer-how-bits-move-on-one-network-segment)
+- [3. Internet layer: addressing and routing across networks](#3-internet-layer-addressing-and-routing-across-networks)
+  - [Routing protocols (a classification puzzle)](#routing-protocols-a-classification-puzzle)
+- [4. Transport layer: process-to-process delivery](#4-transport-layer-process-to-process-delivery)
+  - [UDP vs TCP: when to use which](#udp-vs-tcp-when-to-use-which)
+  - [Why QUIC exists](#why-quic-exists)
+- [5. The security "layer" (it does not fit neatly)](#5-the-security-layer-it-does-not-fit-neatly)
+- [6. Application layer](#6-application-layer)
+  - [6.1 Web and browser protocols](#61-web-and-browser-protocols)
+  - [6.2 Naming, addressing and time](#62-naming-addressing-and-time)
+  - [6.3 Email](#63-email)
+  - [6.4 Remote access and file transfer](#64-remote-access-and-file-transfer)
+  - [6.5 RPC, serialization and API styles](#65-rpc-serialization-and-api-styles)
+  - [6.6 Messaging and streaming](#66-messaging-and-streaming)
+  - [6.7 Databases and caches](#67-databases-and-caches)
+  - [6.8 Real-time media and telephony](#68-real-time-media-and-telephony)
+  - [6.9 Management, monitoring and identity](#69-management-monitoring-and-identity)
+- [7. Where HTTP/2, HTTP/3, WebSocket, gRPC and Thrift fit](#7-where-http2-http3-websocket-grpc-and-thrift-fit)
+  - [7.1 HTTP/2](#71-http2)
+  - [7.2 HTTP/3](#72-http3)
+  - [7.3 WebSocket](#73-websocket)
+  - [7.4 gRPC](#74-grpc)
+  - [7.5 Apache Thrift](#75-apache-thrift)
+- [8. Quick comparison of the "web-adjacent" options](#8-quick-comparison-of-the-web-adjacent-options)
+- [9. What matters most today](#9-what-matters-most-today)
+- [10. Choosing a protocol (decision guide)](#10-choosing-a-protocol-decision-guide)
+- [Related notes](#related-notes)
+
+<!-- /toc -->
+
 ---
 
 ## 1. The map

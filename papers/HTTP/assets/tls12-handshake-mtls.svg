@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" role="img" aria-labelledby="t d">
+<title id="t">TLS 1.2 handshake with client authentication</title>
+<desc id="d">ClientHello, then ServerHello with Certificate, ServerKeyExchange, CertificateRequest and ServerHelloDone, then client Certificate, ClientKeyExchange, CertificateVerify, ChangeCipherSpec and Finished, then the server ChangeCipherSpec and Finished.</desc>
+<defs><marker id="a2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16A34A"/></marker><marker id="aDC2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker></defs>
+<rect x="0.75" y="0.75" width="898.5" height="618.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">mTLS handshake in TLS 1.2 (2 round trips)</text>
+<rect x="85.0" y="66" width="130" height="34" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="150.0" y="87.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Client</text>
+<line x1="150" y1="100" x2="150" y2="600" stroke="#9CA3AF" stroke-width="1.4" stroke-dasharray="5 4"/>
+<rect x="465.0" y="66" width="130" height="34" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="530.0" y="87.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Server</text>
+<line x1="530" y1="100" x2="530" y2="600" stroke="#9CA3AF" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="150" y1="140" x2="530" y2="140" stroke="#2563EB" stroke-width="2" marker-end="url(#a2563EB)"/>
+<text x="340.0" y="132.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ClientHello</text>
+<text x="580" y="134" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4B5563">Round trip 1 starts</text>
+<line x1="530" y1="186" x2="150" y2="186" stroke="#16A34A" stroke-width="2" marker-end="url(#a16A34A)"/>
+<text x="340.0" y="178.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#16A34A" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ServerHello</text>
+<line x1="530" y1="226" x2="150" y2="226" stroke="#DC2626" stroke-width="2" marker-end="url(#aDC2626)"/>
+<text x="340.0" y="204.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#DC2626" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Certificate</text>
+<text x="340.0" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">server chain, sent in PLAINTEXT</text>
+<text x="580" y="220" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#DC2626">Visible to any observer</text>
+<line x1="530" y1="272" x2="150" y2="272" stroke="#16A34A" stroke-width="2" marker-end="url(#a16A34A)"/>
+<text x="340.0" y="250.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#16A34A" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ServerKeyExchange</text>
+<text x="340.0" y="264.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ephemeral key + signature</text>
+<line x1="530" y1="318" x2="150" y2="318" stroke="#DC2626" stroke-width="2" marker-end="url(#aDC2626)"/>
+<text x="340.0" y="296.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#DC2626" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">CertificateRequest</text>
+<text x="340.0" y="310.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">the mTLS step</text>
+<line x1="530" y1="358" x2="150" y2="358" stroke="#16A34A" stroke-width="2" marker-end="url(#a16A34A)"/>
+<text x="340.0" y="350.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#16A34A" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ServerHelloDone</text>
+<line x1="150" y1="410" x2="530" y2="410" stroke="#DC2626" stroke-width="2" marker-end="url(#aDC2626)"/>
+<text x="340.0" y="388.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#DC2626" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Certificate</text>
+<text x="340.0" y="402.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">client chain, PLAINTEXT</text>
+<text x="580" y="404" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#DC2626">Client identity visible to observers</text>
+<line x1="150" y1="456" x2="530" y2="456" stroke="#2563EB" stroke-width="2" marker-end="url(#a2563EB)"/>
+<text x="340.0" y="448.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ClientKeyExchange</text>
+<text x="580" y="450" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#4B5563">Round trip 2</text>
+<line x1="150" y1="502" x2="530" y2="502" stroke="#2563EB" stroke-width="2" marker-end="url(#a2563EB)"/>
+<text x="340.0" y="480.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">CertificateVerify</text>
+<text x="340.0" y="494.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">signature by client key</text>
+<line x1="150" y1="542" x2="530" y2="542" stroke="#2563EB" stroke-width="2" marker-end="url(#a2563EB)"/>
+<text x="340.0" y="534.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#2563EB" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ChangeCipherSpec + Finished</text>
+<line x1="530" y1="582" x2="150" y2="582" stroke="#16A34A" stroke-width="2" marker-end="url(#a16A34A)"/>
+<text x="340.0" y="574.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#16A34A" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">ChangeCipherSpec + Finished</text>
+</svg>

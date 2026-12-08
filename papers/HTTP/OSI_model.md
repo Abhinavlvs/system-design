@@ -2,6 +2,33 @@
 
 Source: https://en.wikipedia.org/wiki/OSI_model (revision oldid 1384423801, last edited 8 November 2026, CC BY-SA 4.0). These notes are a section-by-section paraphrase of that page, in page order, with extra weight on the comparison with the TCP/IP model.
 
+<!-- toc -->
+
+## Table of contents
+
+- [Overview](#overview)
+- [1. Definitions](#1-definitions)
+  - [1.1 Standards documents](#11-standards-documents)
+- [2. Layer architecture](#2-layer-architecture)
+  - [2.1 Layer 1: Physical layer](#21-layer-1-physical-layer)
+  - [2.2 Layer 2: Data link layer](#22-layer-2-data-link-layer)
+  - [2.3 Layer 3: Network layer](#23-layer-3-network-layer)
+  - [2.4 Layer 4: Transport layer](#24-layer-4-transport-layer)
+  - [2.5 Layer 5: Session layer](#25-layer-5-session-layer)
+  - [2.6 Layer 6: Presentation layer](#26-layer-6-presentation-layer)
+  - [2.7 Layer 7: Application layer](#27-layer-7-application-layer)
+- [3. Cross-layer functions](#3-cross-layer-functions)
+- [4. Programming interfaces](#4-programming-interfaces)
+- [5. Comparison to other networking suites](#5-comparison-to-other-networking-suites)
+  - [5.1 Comparison with the TCP/IP model](#51-comparison-with-the-tcpip-model)
+- [6. See also](#6-see-also)
+- [7. References (key items; the page has 51 numbered notes)](#7-references-key-items-the-page-has-51-numbered-notes)
+- [8. Further reading](#8-further-reading)
+- [9. External links](#9-external-links)
+- [Related notes](#related-notes)
+
+<!-- /toc -->
+
 ---
 
 ## Overview

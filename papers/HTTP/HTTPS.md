@@ -2,6 +2,30 @@
 
 Sourcing note: the HTTP Wikipedia page only covers HTTPS briefly (usage share, port 443, the TLS/ALPN requirement for HTTP/2, and two rarely-supported alternatives). Those points are marked **[HTTP page]**. The TLS handshake mechanics, certificate details and TLS version notes below are **general networking knowledge, not taken from the fetched pages**. If you want this file based strictly on Wikipedia's HTTPS and TLS articles, send those URLs.
 
+<!-- toc -->
+
+## Table of contents
+
+- [1. The one-sentence answer](#1-the-one-sentence-answer)
+- [2. Where it sits in the stack](#2-where-it-sits-in-the-stack)
+  - [How the layers are accessed in code](#how-the-layers-are-accessed-in-code)
+  - [Which layer is TLS in?](#which-layer-is-tls-in)
+- [3. What HTTPS gives you](#3-what-https-gives-you)
+- [4. The URL and the port](#4-the-url-and-the-port)
+- [5. How the connection is set up, step by step](#5-how-the-connection-is-set-up-step-by-step)
+  - [5.1 Order of operations](#51-order-of-operations)
+  - [5.2 What happens in the TLS handshake (TLS 1.3, simplified)](#52-what-happens-in-the-tls-handshake-tls-13-simplified)
+  - [5.3 Certificates and trust](#53-certificates-and-trust)
+  - [5.4 Key exchange and forward secrecy](#54-key-exchange-and-forward-secrecy)
+  - [5.5 Session resumption](#55-session-resumption)
+- [6. How HTTPS relates to each HTTP version](#6-how-https-relates-to-each-http-version)
+- [7. What an observer can and cannot see](#7-what-an-observer-can-and-cannot-see)
+- [8. Impact on load balancers, proxies and caches](#8-impact-on-load-balancers-proxies-and-caches)
+- [9. Common misconceptions](#9-common-misconceptions)
+- [Related notes](#related-notes)
+
+<!-- /toc -->
+
 ---
 
 ## 1. The one-sentence answer
