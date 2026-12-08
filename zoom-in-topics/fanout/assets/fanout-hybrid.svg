@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 380" width="940" height="380" role="img" aria-labelledby="t d">
+<title id="t">Hybrid fanout</title>
+<desc id="d">Normal authors are pushed into feed caches. Celebrity posts are not fanned out and are merged in at read time.</desc>
+<defs><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker><marker id="aDC2626" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#DC2626"/></marker></defs>
+<rect x="0.75" y="0.75" width="938.5" height="378.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="470.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">Hybrid: push for most, pull for celebrities</text>
+<rect x="20" y="100" width="120" height="50" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="80.0" y="129.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Normal author</text>
+<rect x="210" y="100" width="130" height="50" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="275.0" y="129.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Fanout workers</text>
+<rect x="410" y="100" width="130" height="50" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5"/>
+<text x="475.0" y="122.39999999999999" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Feed cache</text>
+<text x="475.0" y="140.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">pushed ids</text>
+<rect x="20" y="250" width="120" height="50" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="80.0" y="272.40000000000003" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Celebrity</text>
+<text x="80.0" y="290.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">100M followers</text>
+<rect x="410" y="250" width="130" height="50" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="475.0" y="272.40000000000003" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Post store</text>
+<text x="475.0" y="290.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">recent posts by author</text>
+<rect x="630" y="170" width="140" height="60" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="700.0" y="197.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Feed service</text>
+<text x="700.0" y="215.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">merge + sort</text>
+<rect x="830" y="170" width="90" height="60" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="875.0" y="204.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Reader</text>
+<line x1="140" y1="125" x2="210" y2="125" stroke="#4B5563" stroke-width="2" marker-end="url(#a4B5563)"/>
+<line x1="340" y1="125" x2="410" y2="125" stroke="#4B5563" stroke-width="2" marker-end="url(#a4B5563)"/>
+<line x1="140" y1="275" x2="410" y2="275" stroke="#DC2626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#aDC2626)"/>
+<text x="275" y="265" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#DC2626" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">write once, no fanout</text>
+<line x1="540" y1="125" x2="630" y2="190" stroke="#4B5563" stroke-width="2" marker-end="url(#a4B5563)"/>
+<line x1="540" y1="275" x2="630" y2="215" stroke="#4B5563" stroke-width="2" marker-end="url(#a4B5563)"/>
+<text x="600" y="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#16A34A">read: 1 cache lookup + a few celebrity lookups</text>
+<line x1="770" y1="200" x2="830" y2="200" stroke="#4B5563" stroke-width="2" marker-end="url(#a4B5563)"/>
+<text x="470" y="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">Threshold: push while followers x write_cost stays below the extra read cost.</text>
+</svg>

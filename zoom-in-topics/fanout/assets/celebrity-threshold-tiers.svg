@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 380" width="940" height="380" role="img" aria-labelledby="t d">
+<title id="t">Three fanout tiers by follower count</title>
+<desc id="d">Push to all, push to active followers only, and pull at read time, with hysteresis on the upper boundary.</desc>
+<defs><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16A34A"/></marker></defs>
+<rect x="0.75" y="0.75" width="938.5" height="378.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="470.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">Three tiers by follower count</text>
+<text x="470.0" y="50" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">Illustrative boundaries on a log scale. Tune them from your own numbers.</text>
+<rect x="60" y="110" width="270" height="100" rx="0" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="195.0" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Push to all</text>
+<text x="195.0" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">write every follower&#x27;s feed</text>
+<text x="195.0" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">fast reads, cheap fanout</text>
+<rect x="330" y="110" width="280" height="100" rx="0" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="470.0" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Push to active only</text>
+<text x="470.0" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">skip followers inactive for N days</text>
+<text x="470.0" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">waste cut, inactive build on login</text>
+<rect x="610" y="110" width="270" height="100" rx="0" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+<text x="745.0" y="140" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Pull at read time</text>
+<text x="745.0" y="164" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">no fanout, merge on read</text>
+<text x="745.0" y="184" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">no write storm, small extra read</text>
+<line x1="60" y1="230" x2="880" y2="230" stroke="#4B5563" stroke-width="1.6"/>
+<line x1="60" y1="225" x2="60" y2="235" stroke="#4B5563" stroke-width="1.6"/>
+<text x="60" y="252" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">1</text>
+<line x1="330" y1="225" x2="330" y2="235" stroke="#4B5563" stroke-width="1.6"/>
+<text x="330" y="252" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">100K</text>
+<line x1="610" y1="225" x2="610" y2="235" stroke="#4B5563" stroke-width="1.6"/>
+<text x="610" y="252" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">1M</text>
+<line x1="880" y1="225" x2="880" y2="235" stroke="#4B5563" stroke-width="1.6"/>
+<text x="880" y="252" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">100M+</text>
+<text x="470" y="278" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">followers (log scale)</text>
+<line x1="560" y1="300" x2="660" y2="300" stroke="#16A34A" stroke-width="2" marker-end="url(#a16A34A)" marker-start="url(#a16A34A)"/>
+<text x="610" y="324" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">promote at 1M, demote at 700K</text>
+<text x="610" y="342" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">a gap stops authors flapping between tiers</text>
+</svg>

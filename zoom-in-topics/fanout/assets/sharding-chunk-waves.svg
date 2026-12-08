@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-labelledby="t d">
+<title id="t">Chunks processed in waves</title>
+<desc id="d">Ten chunks run on four workers in three waves; the last wave leaves two workers idle.</desc>
+<defs></defs>
+<rect x="0.75" y="0.75" width="898.5" height="358.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">Chunks run in waves</text>
+<text x="450.0" y="50" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">10 chunks, 4 workers: time = ceil(10 / 4) x t_chunk = 3 x t_chunk</text>
+<rect x="30" y="95" width="100" height="40" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="80.0" y="119.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Worker 1</text>
+<line x1="140" y1="115" x2="750" y2="115" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="30" y="150" width="100" height="40" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="80.0" y="174.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Worker 2</text>
+<line x1="140" y1="170" x2="750" y2="170" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="30" y="205" width="100" height="40" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="80.0" y="229.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Worker 3</text>
+<line x1="140" y1="225" x2="750" y2="225" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="30" y="260" width="100" height="40" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="80.0" y="284.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Worker 4</text>
+<line x1="140" y1="280" x2="750" y2="280" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="156" y="95" width="188" height="40" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="250.0" y="119.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">chunk 1</text>
+<rect x="156" y="150" width="188" height="40" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="250.0" y="174.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">chunk 2</text>
+<rect x="156" y="205" width="188" height="40" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="250.0" y="229.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">chunk 3</text>
+<rect x="156" y="260" width="188" height="40" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="250.0" y="284.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">chunk 4</text>
+<text x="250.0" y="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#4B5563">wave 1</text>
+<rect x="356" y="95" width="188" height="40" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="450.0" y="119.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">chunk 5</text>
+<rect x="356" y="150" width="188" height="40" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="450.0" y="174.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">chunk 6</text>
+<rect x="356" y="205" width="188" height="40" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="450.0" y="229.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">chunk 7</text>
+<rect x="356" y="260" width="188" height="40" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="450.0" y="284.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">chunk 8</text>
+<text x="450.0" y="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#4B5563">wave 2</text>
+<rect x="556" y="95" width="188" height="40" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="650.0" y="119.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">chunk 9</text>
+<rect x="556" y="150" width="188" height="40" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="650.0" y="174.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">chunk 10</text>
+<rect x="556" y="205" width="188" height="40" rx="6" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="650.0" y="230" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#9CA3AF" font-style="italic">idle</text>
+<rect x="556" y="260" width="188" height="40" rx="6" fill="#FFFFFF" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="650.0" y="285" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#9CA3AF" font-style="italic">idle</text>
+<text x="650.0" y="320" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#4B5563">wave 3</text>
+<line x1="350" y1="80" x2="350" y2="305" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="550" y1="80" x2="550" y2="305" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="750" y1="80" x2="750" y2="305" stroke="#9CA3AF" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="450" y="346" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">Smaller chunks mean more of them per worker, so the idle tail of the last wave shrinks.</text>
+</svg>

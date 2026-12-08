@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" role="img" aria-labelledby="t d">
+<title id="t">Fanout on read versus fanout on write</title>
+<desc id="d">Left: the reader queries every followed author at read time. Right: the author&#x27;s post is copied into every follower&#x27;s feed at write time, so a read is one lookup.</desc>
+<defs><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker></defs>
+<rect x="0.75" y="0.75" width="898.5" height="398.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="450.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">Where the work happens</text>
+<text x="450.0" y="50" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">Same data, same result. Only the moment of the expensive step changes.</text>
+<rect x="20" y="70" width="430" height="310" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="470" y="70" width="410" height="310" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="235" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Fanout on read (pull)</text>
+<text x="675" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#111827">Fanout on write (push)</text>
+<rect x="40" y="210" width="100" height="50" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="90.0" y="232.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Reader</text>
+<text x="90.0" y="250.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">opens app</text>
+<rect x="290" y="120" width="130" height="38" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="355.0" y="143.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Author 1</text>
+<line x1="140" y1="235" x2="290" y2="139" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<rect x="290" y="175" width="130" height="38" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="355.0" y="198.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Author 2</text>
+<line x1="140" y1="235" x2="290" y2="194" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<rect x="290" y="230" width="130" height="38" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="355.0" y="253.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Author 3</text>
+<line x1="140" y1="235" x2="290" y2="249" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<rect x="290" y="285" width="130" height="38" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="355.0" y="308.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">... F authors</text>
+<line x1="140" y1="235" x2="290" y2="304" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<text x="215" y="355" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#DC2626">cost per read: F lookups + a merge sort</text>
+<rect x="490" y="210" width="100" height="50" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="540.0" y="232.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Author</text>
+<text x="540.0" y="250.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">posts once</text>
+<rect x="740" y="120" width="125" height="38" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="802.5" y="143.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Feed of f1</text>
+<line x1="590" y1="235" x2="740" y2="139" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<rect x="740" y="175" width="125" height="38" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="802.5" y="198.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Feed of f2</text>
+<line x1="590" y1="235" x2="740" y2="194" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<rect x="740" y="230" width="125" height="38" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="802.5" y="253.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Feed of f3</text>
+<line x1="590" y1="235" x2="740" y2="249" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<rect x="740" y="285" width="125" height="38" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="802.5" y="308.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">... N feeds</text>
+<line x1="590" y1="235" x2="740" y2="304" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<text x="675" y="355" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#16A34A">cost per post: N writes. A read is 1 lookup.</text>
+</svg>

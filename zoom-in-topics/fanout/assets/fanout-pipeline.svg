@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" role="img" aria-labelledby="t d">
+<title id="t">Fanout pipeline</title>
+<desc id="d">A post is stored and enqueued; fanout workers read the follower list and write the post id into each follower&#x27;s feed cache.</desc>
+<defs><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker><marker id="a16A34A" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#16A34A"/></marker></defs>
+<rect x="0.75" y="0.75" width="938.5" height="428.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="470.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">Fanout pipeline</text>
+<text x="470.0" y="50" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">The poster returns after step 3. Everything to the right of the queue is asynchronous.</text>
+<rect x="20" y="170" width="90" height="50" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="65.0" y="199.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Author</text>
+<rect x="165" y="170" width="120" height="50" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="225.0" y="199.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Post service</text>
+<rect x="165" y="300" width="120" height="50" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="225.0" y="329.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Post DB</text>
+<rect x="345" y="170" width="110" height="50" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="400.0" y="192.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Queue</text>
+<text x="400.0" y="210.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">Kafka / SQS</text>
+<rect x="520" y="95" width="130" height="50" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="585.0" y="124.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Worker 1</text>
+<rect x="520" y="170" width="130" height="50" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="585.0" y="199.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Worker 2</text>
+<rect x="520" y="245" width="130" height="50" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="585.0" y="274.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Worker 3</text>
+<rect x="740" y="170" width="170" height="50" rx="6" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.5"/>
+<text x="825.0" y="192.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Feed cache</text>
+<text x="825.0" y="210.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">post ids per follower</text>
+<rect x="740" y="320" width="170" height="50" rx="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+<text x="825.0" y="342.40000000000003" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Graph service</text>
+<text x="825.0" y="360.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">who follows author</text>
+<line x1="110" y1="195" x2="165" y2="195" stroke="#4B5563" stroke-width="2" marker-end="url(#a4B5563)"/>
+<text x="138" y="185" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">1</text>
+<line x1="225" y1="220" x2="225" y2="300" stroke="#4B5563" stroke-width="2" marker-end="url(#a4B5563)"/>
+<text x="238" y="265" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="start" fill="#111827" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">2 store</text>
+<line x1="285" y1="195" x2="345" y2="195" stroke="#4B5563" stroke-width="2" marker-end="url(#a4B5563)"/>
+<text x="315" y="185" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">3</text>
+<line x1="455" y1="195" x2="520" y2="120" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="650" y1="120" x2="740" y2="195" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="455" y1="195" x2="520" y2="195" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="650" y1="195" x2="740" y2="195" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="455" y1="195" x2="520" y2="270" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="650" y1="270" x2="740" y2="195" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<text x="420" y="262" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">4 consume</text>
+<line x1="600" y1="295" x2="740" y2="345" stroke="#16A34A" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#a16A34A)"/>
+<text x="640" y="345" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#16A34A" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">5 get followers</text>
+<text x="820" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">6 write post_id (idempotent)</text>
+<text x="470" y="405" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">Retries may deliver an event twice, so step 6 must be safe to repeat.</text>
+</svg>

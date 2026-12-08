@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 350" width="940" height="350" role="img" aria-labelledby="t d">
+<title id="t">Celebrity posts replicated to every feed server</title>
+<desc id="d">A pub/sub topic broadcasts the few celebrity posts to an in-memory map on each feed server.</desc>
+<defs><marker id="a4B5563" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4B5563"/></marker></defs>
+<rect x="0.75" y="0.75" width="938.5" height="348.5" rx="10" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1.5"/>
+<text x="470.0" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#111827">Replicate the small celebrity set everywhere</text>
+<rect x="20" y="140" width="110" height="56" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="75.0" y="172.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Celebrity</text>
+<rect x="170" y="140" width="120" height="56" rx="6" fill="#FCE7F3" stroke="#DB2777" stroke-width="1.5"/>
+<text x="230.0" y="172.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Post service</text>
+<rect x="335" y="140" width="120" height="56" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="395.0" y="165.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Pub/sub topic</text>
+<text x="395.0" y="183.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">celebrity-posts</text>
+<rect x="540" y="70" width="190" height="56" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="635.0" y="95.05" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Feed server 1</text>
+<text x="635.0" y="112.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">map: author -&gt; last 20 ids</text>
+<line x1="455" y1="168" x2="540" y2="98" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="730" y1="98" x2="800" y2="168" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<rect x="540" y="140" width="190" height="56" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="635.0" y="165.04999999999998" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Feed server 2</text>
+<text x="635.0" y="182.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">map: author -&gt; last 20 ids</text>
+<line x1="455" y1="168" x2="540" y2="168" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="730" y1="168" x2="800" y2="168" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<rect x="540" y="210" width="190" height="56" rx="6" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="635.0" y="235.04999999999998" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" fill="#111827">Feed server N</text>
+<text x="635.0" y="252.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#4B5563">map: author -&gt; last 20 ids</text>
+<line x1="455" y1="168" x2="540" y2="238" stroke="#4B5563" stroke-width="1.8" marker-end="url(#a4B5563)"/>
+<line x1="730" y1="238" x2="800" y2="168" stroke="#4B5563" stroke-width="1.6" marker-end="url(#a4B5563)"/>
+<line x1="130" y1="168" x2="170" y2="168" stroke="#4B5563" stroke-width="2" marker-end="url(#a4B5563)"/>
+<line x1="290" y1="168" x2="335" y2="168" stroke="#4B5563" stroke-width="2" marker-end="url(#a4B5563)"/>
+<rect x="800" y="140" width="120" height="56" rx="6" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="860.0" y="172.55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#111827">Readers</text>
+<text x="470" y="310" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" text-anchor="middle" fill="#4B5563">about 12 celebrity posts/s x 2,000 servers = 24K messages/s. Map size: 100K celebrities x 20 ids x 8 B = 16 MB.</text>
+</svg>
